@@ -1,4 +1,10 @@
-
+<p align="center">
+  <img
+    src="Kalash%20Nanda%20Developer%20Portfolio%20Banner.png"
+    width="100%"
+    alt="Kalash Nanda - Java Backend Developer"
+  />
+</p>
 <h1 align="center">Hi 👋, I'm Kalash Nanda</h1>
 
 <h3 align="center">
